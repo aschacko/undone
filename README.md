@@ -198,10 +198,8 @@ The original Django test suite contains 29 tests covering CSV validation, upload
 
 AI integration can also be verified through the application by uploading sample feedback, clicking Analyze with AI, and checking the saved predictions.
 
-If feedback/test_ai_integration.py has been added, its tests can be run separately:
-```
-python manage.py test feedback.test_ai_integration --settings=undone_project.settings.development
-```
+AI integration tests verify that predicted themes are saved correctly, dataset ownership is enforced, and existing manual theme assignments are preserved.
+
 ```
 undone/
 ├── ai_comparison/
@@ -258,6 +256,14 @@ Future improvements include expanding the training dataset, adding more cancella
 - Wireframes — Original application designs.
 - Project Idea Description — Original Project 2 proposal.
   
+## Documentation
+
+- [P2-A3 AI Implementation](docs/P2-A3_ai_implementation.md)
+- [Development Roadmap](docs/P2-A3_roadmap.md)
+- [Team Notes](docs/notes/notes.txt)
+- [Wireframes](docs/wireframes/)
+- [Project Idea Description](docs/Undone_Project_Idea_Description.pdf)
+
 Ashok Chacko
 - Developed the Django application architecture and backend functionality.
 - Implemented database models, CSV uploading, validation, and column mapping.
